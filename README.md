@@ -29,7 +29,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/terminal-setup.git
+git clone https://github.com/kranks-uga/terminal-setup
 cd terminal-setup
 ./install.sh
 ```

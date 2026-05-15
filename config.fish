@@ -5,6 +5,9 @@ if status is-interactive
     # Starship prompt
     starship init fish | source
 
+    # Zoxide (умный cd с командой z)
+    zoxide init fish | source
+
     # Useful aliases (eza with icons)
     alias ls="eza --icons"
     alias ll="eza -lah --icons --git"

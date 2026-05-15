@@ -31,6 +31,7 @@ sudo pacman -S --needed --noconfirm \
     btop \
     lazygit \
     kitty \
+    zoxide \
     ttf-firacode-nerd
 
 print_done "Пакеты установлены"
@@ -53,7 +54,7 @@ print_done "Конфиги скопированы"
 # 4. Установка Fisher и плагинов
 print_step "Установка Fisher и плагинов для Fish..."
 fish -c "curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher"
-fish -c "fisher install PatrickF1/fzf.fish jethrokuan/z jorgebucaran/autopair.fish"
+fish -c "fisher install PatrickF1/fzf.fish jorgebucaran/autopair.fish"
 
 print_done "Fisher и плагины установлены"
 

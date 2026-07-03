@@ -1,7 +1,4 @@
 if status is-interactive
-    # Fastfetch при запуске
-    fastfetch
-
     # Starship prompt
     starship init fish | source
 

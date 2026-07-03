@@ -32,7 +32,8 @@ sudo pacman -S --needed --noconfirm \
     lazygit \
     kitty \
     zoxide \
-    ttf-firacode-nerd
+    ttf-firacode-nerd \
+    cava
 
 print_done "Пакеты установлены"
 
@@ -40,6 +41,7 @@ print_done "Пакеты установлены"
 print_step "Создание директорий конфигов..."
 mkdir -p ~/.config/fish/functions
 mkdir -p ~/.config/kitty
+mkdir -p ~/.config/cava
 
 # 3. Копирование конфигов
 print_step "Копирование конфигов..."
@@ -48,6 +50,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cp "$SCRIPT_DIR/config.fish" ~/.config/fish/config.fish
 cp "$SCRIPT_DIR/starship.toml" ~/.config/starship.toml
 cp "$SCRIPT_DIR/kitty.conf" ~/.config/kitty/kitty.conf
+cp "$SCRIPT_DIR/cava/config" ~/.config/cava/config
+sudo cp "$SCRIPT_DIR/pacman.conf" /etc/pacman.conf
 
 print_done "Конфиги скопированы"
 
@@ -77,6 +81,15 @@ echo ""
 if [[ $REPLY =~ ^[Yy]$ ]]; then
     chsh -s /usr/bin/fish
     print_done "Fish установлен как shell по умолчанию"
+fi
+
+# 7. Fastfetch при запуске (опционально)
+echo ""
+read -p "Запускать fastfetch при старте терминала? [y/N] " -n 1 -r
+echo ""
+if [[ $REPLY =~ ^[Yy]$ ]]; then
+    sed -i '/if status is-interactive/a\\    fastfetch' ~/.config/fish/config.fish
+    print_done "Fastfetch включён при запуске"
 fi
 
 echo ""

@@ -17,6 +17,7 @@
 - **fastfetch** — информация о системе при запуске
 - **btop** — системный монитор
 - **lazygit** — TUI для git
+- **cava** — визуализатор аудио в терминале
 
 ## Скриншот
 
@@ -88,6 +89,8 @@ z <dir>   # умный cd (запоминает частые папки)
 - Prompt: `~/.config/starship.toml`
 - Fish: `~/.config/fish/config.fish`
 - Kitty: `~/.config/kitty/kitty.conf`
+- Cava: `~/.config/cava/config`
+- Pacman: `/etc/pacman.conf`
 
 ## Лицензия
 

@@ -6,10 +6,10 @@ if status is-interactive
     zoxide init fish | source
 
     # Useful aliases (eza with icons)
-    alias ls="eza --icons"
-    alias ll="eza -lah --icons --git"
-    alias la="eza -a --icons"
-    alias lt="eza --tree --icons --level=2"
+    alias ls="eza --icons=auto"
+    alias ll="eza -lah --icons=auto --git"
+    alias la="eza -a --icons=auto"
+    alias lt="eza --tree --icons=auto --level=2"
     alias cat="bat --style=auto"
     alias grep="grep --color=auto"
     alias df="df -h"
